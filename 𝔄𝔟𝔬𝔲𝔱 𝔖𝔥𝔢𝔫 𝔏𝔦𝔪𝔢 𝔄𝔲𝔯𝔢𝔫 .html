@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#e9e5dc">
+<title>Shen Lime Auren — A Life Called Lime</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --paper:#f3f0e9;--paper-deep:#e9e4da;--ink:#34332f;--muted:#77746d;
+  --line:#d8d1c5;--accent:#8b8172;--white:#fbfaf7;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:"DM Sans",sans-serif;line-height:1.85}
+body:before{content:"";position:fixed;inset:13px;border:1px solid rgba(139,129,114,.28);pointer-events:none;z-index:5}
+a{color:inherit}
+.hero{
+ min-height:88vh;display:flex;align-items:center;justify-content:center;text-align:center;
+ padding:90px 24px;background:
+ linear-gradient(rgba(243,240,233,.78),rgba(243,240,233,.91)),
+ url("https://images.openai.com/static-rsc-4/aEhOC4znwNJOCFEMat0-a97n5ob10OAXX8Lmo65La822VTGZxQGpr5SUw-lMJmcUmWm0m6WNR5VqkCZRlZthZNqqBsIl8qzOoVOegr6etFkLROyIvZKNT5DbeYw9xrBofgaqfOTLcJRqI22lix82Zxvyd51sTw3F7pEjmibXD3GrRvtS3jbLCBxm_lBkH_Nc?purpose=fullsize") center/cover;
+ position:relative
+}
+.hero:after{content:"";position:absolute;width:min(620px,85vw);height:75%;border:1px solid rgba(139,129,114,.45);pointer-events:none}
+.hero-inner{position:relative;z-index:1;max-width:760px}
+.eyebrow{font-size:10px;letter-spacing:.38em;text-transform:uppercase;color:var(--accent)}
+.hero h1{font-family:"Cormorant Garamond",serif;font-weight:500;font-size:clamp(3.8rem,10vw,7.8rem);line-height:.9;letter-spacing:.015em;margin:28px 0 18px}
+.hero .subtitle{font-family:"Cormorant Garamond",serif;font-size:clamp(1.2rem,3vw,1.7rem);font-style:italic;color:#6e695f}
+.hero-rule{width:68px;height:1px;background:var(--accent);margin:30px auto}
+.hero-meta{font-size:10px;letter-spacing:.25em;text-transform:uppercase;color:var(--muted)}
+main{max-width:940px;margin:0 auto;padding:30px 26px 100px}
+.intro{max-width:680px;margin:0 auto 76px;text-align:center;padding:34px 20px 0}
+.intro p{font-family:"Cormorant Garamond",serif;font-size:1.45rem;line-height:1.6;color:#625e56}
+.section{margin:0 auto 74px;position:relative}
+.section-heading{display:flex;align-items:center;gap:18px;margin-bottom:22px}
+.section-number{font-family:"Cormorant Garamond",serif;font-size:1.4rem;color:var(--accent);font-style:italic}
+.section h2{font-family:"Cormorant Garamond",serif;font-size:2.15rem;font-weight:500;line-height:1.1;margin:0}
+.section-heading:after{content:"";height:1px;background:var(--line);flex:1}
+.section p{font-size:14px;color:#55534e;margin:0 0 17px}
+.section p:last-child{margin-bottom:0}
+.photo-strip{display:grid;grid-template-columns:1.15fr .85fr;gap:14px;margin:34px 0 0}
+.photo-strip img{width:100%;height:260px;object-fit:cover;filter:saturate(.72) contrast(.94)}
+.photo-strip img:nth-child(2){height:220px;margin-top:40px}
+.family-card{border:1px solid var(--line);background:rgba(251,250,247,.58);padding:22px 25px;margin:18px 0}
+.family-card h3{font-family:"Cormorant Garamond",serif;font-size:1.45rem;font-weight:600;margin:0 0 8px}
+.family-card p{margin:0;font-size:13px}
+.food-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:25px}
+.food-item{background:var(--white);border:1px solid var(--line);padding:18px 16px;text-align:center}
+.food-item span{display:block;font-family:"Cormorant Garamond",serif;font-size:1.2rem;color:#625d54}
+.food-item small{font-size:9px;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.closing{margin-top:90px;padding:54px 30px;text-align:center;background:var(--paper-deep);border:1px solid var(--line);position:relative}
+.closing:before,.closing:after{content:"✧";position:absolute;color:var(--accent);font-size:18px}
+.closing:before{top:16px;left:20px}.closing:after{bottom:16px;right:20px}
+.closing h2{font-family:"Cormorant Garamond",serif;font-size:2.5rem;font-weight:500;margin:0 0 20px}
+.closing p{max-width:650px;margin:0 auto 14px;font-size:14px;color:#55534e}
+.signature{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:1.3rem;color:var(--accent);margin-top:25px}
+footer{text-align:center;padding:25px;color:#8a857c;font-size:9px;letter-spacing:.25em;text-transform:uppercase}
+@media(max-width:600px){
+ body:before{inset:6px}.hero{min-height:76vh;padding:65px 20px}
+ main{padding:10px 24px 70px}.intro{margin-bottom:58px}
+ .section{margin-bottom:58px}.section h2{font-size:1.85rem}
+ .photo-strip{grid-template-columns:1fr 1fr;gap:9px}.photo-strip img{height:180px}.photo-strip img:nth-child(2){height:155px;margin-top:25px}
+ .food-grid{grid-template-columns:1fr}.food-item{padding:14px}
+ .closing{padding:45px 22px}
+}
+@media print{
+ body{background:white}body:before{display:none}.hero{min-height:70vh;break-after:page}
+ .section{break-inside:avoid}.photo-strip img{filter:none}
+}
+</style>
+</head>
+<body>
+<header class="hero">
+ <div class="hero-inner">
+  <div class="eyebrow">The Shen Family Chronicle</div>
+  <h1>Shen Lime<br>Auren</h1>
+  <div class="hero-rule"></div>
+  <div class="subtitle">The Story of a Boy Named Lime</div>
+  <div class="hero-meta">31 December · China to Jakarta</div>
+ </div>
+</header>
+
+<main>
+ <div class="intro">
+  <div class="eyebrow">A quiet kind of happiness</div>
+  <p>“Tidak semua cerita kehidupan harus dimulai dengan kesedihan. Ada pula kisah yang tumbuh dari rumah yang hangat, kasih sayang, dan kebahagiaan sederhana.”</p>
+ </div>
+
+ <section class="section">
+  <div class="section-heading"><span class="section-number">I.</span><h2>Awal Kehidupan — China</h2></div>
+  <p>Shen Lime Auren, atau yang lebih akrab dipanggil Lime, merupakan seorang pemuda berusia 18 tahun yang lahir pada tanggal 31 Desember di China. Ia berasal dari keluarga Shen, sebuah keluarga yang memiliki kehidupan berkecukupan dan dikenal memiliki hubungan erat antaranggota keluarganya.</p>
+  <p>Lime menghabiskan tujuh tahun pertama kehidupannya di China sebelum akhirnya pindah ke Jakarta, Indonesia, bersama keluarganya. Masa kecilnya dipenuhi berbagai kenangan sederhana, mulai dari bermain bersama saudara-saudaranya hingga menghabiskan waktu bersama kedua orang tuanya.</p>
+  <p>Sejak kecil, Lime tumbuh dalam lingkungan keluarga yang hangat dan penuh kasih sayang. Ia tidak pernah mengenal kehidupan keluarga yang dipenuhi kekerasan ataupun perlakuan buruk. Baginya, rumah merupakan tempat paling nyaman untuk kembali, tempat ia bisa menjadi dirinya sendiri tanpa perlu merasa khawatir.</p>
+  <div class="photo-strip">
+   <img src="https://images.openai.com/static-rsc-4/aEhOC4znwNJOCFEMat0-a97n5ob10OAXX8Lmo65La822VTGZxQGpr5SUw-lMJmcUmWm0m6WNR5VqkCZRlZthZNqqBsIl8qzOoVOegr6etFkLROyIvZKNT5DbeYw9xrBofgaqfOTLcJRqI22lix82Zxvyd51sTw3F7pEjmibXD3GrRvtS3jbLCBxm_lBkH_Nc?purpose=fullsize" alt="Suasana arsitektur Beijing">
+   <img src="https://images.openai.com/static-rsc-4/DuOe0K6Am20ChVpauwJddkd_iMcXfcRhZLoEMYt0IsWqy546cIKk79MxacP6bBUnzAeMui2YD6jbKQABnCtoUkJcyc9hTBkfqYz37MmYPweFKu9c_Wf_2bomndXr-t2yT9JJ0DhjMuWsxvUL6NqsezGOl6_DlqV_HdaByPHnd-BPeL5fP9_6URv8a3SwrJ5n?purpose=fullsize" alt="Jalanan tradisional di Beijing">
+  </div>
+ </section>
+
+ <section class="section">
+  <div class="section-heading"><span class="section-number">II.</span><h2>Latar Belakang Keluarga</h2></div>
+  <div class="family-card">
+   <h3>Shen Liyu — Ayah</h3>
+   <p>Ayahnya, Shen Liyu, merupakan pria berusia 42 tahun yang memiliki darah campuran China dan Bandung. Ia adalah seorang pebisnis yang cukup terkenal di Beijing, China. Kesuksesannya tidak didapatkan begitu saja, melainkan melalui kerja keras dan kedisiplinan yang telah tertanam sejak lama.</p>
+   <p style="margin-top:12px">Liyu memiliki latar belakang keluarga militer karena ayahnya merupakan mantan komandan militer. Didikan tersebut membentuk kepribadiannya menjadi sosok yang tegas, disiplin, dan memiliki rasa tanggung jawab besar. Meskipun kesibukannya dalam dunia bisnis cukup menyita waktu, ia selalu berusaha memenuhi kewajibannya sebagai seorang ayah dan memastikan istri serta anak-anaknya mendapatkan kehidupan yang layak.</p>
+  </div>
+  <div class="family-card">
+   <h3>Lin Zu Xi — Ibu</h3>
+   <p>Sementara itu, ibunya, Lin Zu Xi, merupakan perempuan asli China berusia 39 tahun. Sebelum menjadi ibu rumah tangga, Zu Xi pernah menempuh pendidikan kedokteran dan berhasil menjadi salah satu lulusan terbaik di universitasnya. Namun, setelah membangun rumah tangga, ia memutuskan untuk lebih banyak mencurahkan waktunya kepada keluarga.</p>
+   <p style="margin-top:12px">Setiap harinya, Zu Xi mengurus berbagai pekerjaan rumah, mulai dari memasak, membersihkan rumah, hingga memastikan kebutuhan suami dan anak-anaknya terpenuhi. Ia merupakan sosok ibu yang penuh kasih sayang dan selalu berusaha memberikan perhatian kepada ketiga anaknya.</p>
+  </div>
+ </section>
+
+ <section class="section">
+  <div class="section-heading"><span class="section-number">III.</span><h2>Tiga Bersaudara</h2></div>
+  <p>Lime merupakan anak kedua dari tiga bersaudara. Posisi sebagai anak tengah membuatnya memiliki hubungan yang cukup unik dengan kedua saudaranya.</p>
+  <div class="family-card">
+   <h3>Shen Zhou Renji <span style="font-size:1rem;color:#8b8172;font-style:italic">— Kakak laki-laki</span></h3>
+   <p>Zhou Renji merupakan anak pertama dalam keluarga Shen. Ia memiliki hubungan yang cukup dekat dengan Lime, terutama karena keduanya sering menghabiskan waktu bersama dengan bermain game. PUBG dan Mobile Legends menjadi dua permainan yang paling sering mereka mainkan. Tidak jarang mereka menghabiskan waktu berjam-jam hanya untuk bermain, bercanda, atau saling menyalahkan ketika mengalami kekalahan. Meskipun terkadang suka mengganggu adiknya, Renji sebenarnya cukup perhatian terhadap Lime.</p>
+  </div>
+  <div class="family-card">
+   <h3>Shen Lime Auren <span style="font-size:1rem;color:#8b8172;font-style:italic">— Anak kedua</span></h3>
+   <p>Sebagai anak tengah, Lime tumbuh dengan kepribadian yang cukup khas. Ia bukan seseorang yang mudah berbaur dengan orang baru. Ketika berada di lingkungan yang belum dikenalnya, Lime cenderung lebih banyak diam dan memperhatikan keadaan sekitar. Terkadang, ia juga merasa gugup ketika harus memulai percakapan. Namun, ketika sudah merasa nyaman, ia bisa menjadi pribadi yang lebih santai, menyenangkan, dan tidak terlalu canggung dalam berinteraksi.</p>
+  </div>
+  <div class="family-card">
+   <h3>Shen Yao Ming <span style="font-size:1rem;color:#8b8172;font-style:italic">— Adik perempuan</span></h3>
+   <p>Yao Ming merupakan anak bungsu sekaligus adik perempuan Lime. Ia sangat senang menghabiskan waktu bermain bersama kakaknya. Tidak jarang Yao Ming mencari perhatian Lime ketika sedang memiliki waktu luang, bahkan terkadang mengajaknya bermain di saat Lime sedang sibuk. Walaupun terkadang merasa kerepotan, Lime sebenarnya sangat menyayangi adiknya dan tidak pernah benar-benar keberatan dengan kehadirannya.</p>
+  </div>
+ </section>
+
+ <section class="section">
+  <div class="section-heading"><span class="section-number">IV.</span><h2>Perpindahan ke Indonesia</h2></div>
+  <p>Ketika Lime menginjak usia tujuh tahun, kehidupannya mengalami perubahan setelah keluarganya memutuskan untuk pindah dari China menuju Jakarta, Indonesia. Keputusan tersebut berkaitan dengan perkembangan bisnis ayahnya yang mulai membutuhkan jangkauan lebih luas.</p>
+  <p>Perpindahan itu menjadi pengalaman baru bagi Lime. Ia harus meninggalkan lingkungan tempat dirinya dilahirkan dan dibesarkan selama tujuh tahun pertama kehidupannya. Bahasa, kebiasaan, hingga orang-orang baru menjadi sesuatu yang harus ia kenali secara perlahan.</p>
+  <p>Pada awal kepindahannya, Lime membutuhkan waktu untuk menyesuaikan diri. Beruntung, ia tidak harus menghadapi perubahan tersebut sendirian karena kedua saudaranya turut menemani perjalanan hidupnya di tempat yang baru.</p>
+  <p>Seiring berjalannya waktu, Jakarta mulai menjadi rumah kedua baginya. Ia mulai terbiasa dengan kehidupan di Indonesia, mengenal lingkungan sekitar, dan membangun berbagai kenangan baru bersama keluarganya.</p>
+  <p>Meskipun begitu, kenangan tentang China tetap menjadi bagian dari dirinya, terutama masa kecil yang ia habiskan bersama keluarga sebelum kepindahan tersebut.</p>
+  <div class="photo-strip">
+   <img src="https://images.openai.com/static-rsc-4/J2j2qXUgoGxfDH0f9ba_a4PYl48VBt13t4S2D43dkLYc9uAKT02Sw0xkJKeWCKbaJOwv24oWkESj2cehq-Mglun87t8EMIRSKXqgxObK2ODDomn7r88xTmFW_Y748AMW7Xf9Elj8A1MwbE1a7NYPdVhRP7w-faC5qF6PJamAnXNXq4hE0vrhcqaxP3BPndWM?purpose=fullsize" alt="Suasana kota Jakarta">
+   <img src="https://images.openai.com/static-rsc-4/Hh5m7uzLD6smQfErJ8Da9QXuk4uhSsGprVHdDtoCGqq-miS0FOB7IQsYjhewTUYUdWLZQFD6dPdUEycYzajAyua7BsFyh4VV1fv_opN04GOQLS99ABrcFnlVXtk2l7UvOVZjDKk0QTahU9aNVF2KFzJJuKD_bh8buAfDs9aeb0numTSZ3-bd4gOzA23ZoHO?purpose=fullsize" alt="Gedung pencakar langit Jakarta">
+  </div>
+ </section>
+
+ <section class="section">
+  <div class="section-heading"><span class="section-number">V.</span><h2>Masa Remaja — Mengenal Diri Sendiri</h2></div>
+  <p>Memasuki usia remaja, Lime mulai menunjukkan kepribadian yang semakin jelas. Ia bukan tipe orang yang langsung mudah akrab dengan seseorang. Ketika bertemu orang baru, ia cenderung membutuhkan waktu untuk merasa nyaman sebelum akhirnya berani membuka percakapan.</p>
+  <p>Terkadang, Lime terlalu memikirkan bagaimana dirinya harus bersikap ketika berhadapan dengan orang yang belum dikenalnya. Hal tersebut membuatnya sesekali merasa gugup dan kesulitan menentukan topik pembicaraan.</p>
+  <p>Namun, bukan berarti ia tidak menyukai lingkungan sosial. Ketika sudah menemukan orang yang cocok, Lime bisa menjadi pribadi yang cukup menyenangkan. Ia mampu bercanda, berbicara lebih leluasa, dan menikmati waktu bersama tanpa harus terlalu banyak memikirkan perkataannya.</p>
+  <p>Selain itu, Lime memiliki beberapa kegemaran yang cukup melekat dalam kesehariannya.</p>
+  <div class="food-grid">
+   <div class="food-item"><span>Olahan ayam</span><small>Makanan favorit</small></div>
+   <div class="food-item"><span>Soes & matcha cake</span><small>Sweet treats</small></div>
+   <div class="food-item"><span>Dark chocolate</span><small>Minuman favorit</small></div>
+   <div class="food-item"><span>Matcha latte</span><small>Minuman favorit</small></div>
+   <div class="food-item"><span>Air putih</span><small>Teman sehari-hari</small></div>
+   <div class="food-item"><span>Makan & olahraga</span><small>Hobi</small></div>
+  </div>
+  <p style="margin-top:20px">Lime sangat menyukai berbagai olahan ayam. Baginya, ayam yang dimasak dengan cara apa pun tetap menjadi pilihan yang sulit ditolak. Selain itu, ia juga menyukai kue soes dan matcha cake, terutama ketika sedang ingin menikmati makanan manis. Dark chocolate dan matcha latte merupakan dua minuman yang paling disukainya. Namun, ia tetap menjadikan air putih sebagai minuman utama untuk menemani aktivitas sehari-hari. Makan dan olahraga menjadi dua kegiatan yang paling sering mengisi waktu luangnya. Ia menikmati berbagai makanan sekaligus menyukai aktivitas fisik yang dapat membantu menjaga kebugaran tubuhnya.</p>
+ </section>
+
+ <section class="section">
+  <div class="section-heading"><span class="section-number">VI.</span><h2>Kehidupan Keluarga — Tempat untuk Pulang</h2></div>
+  <p>Di balik segala perubahan yang dialami Lime, ada satu hal yang tidak pernah berubah, yaitu keluarganya.</p>
+  <p>Shen Liyu mungkin sering disibukkan oleh urusan bisnis, tetapi ia selalu berusaha hadir dalam kehidupan anak-anaknya. Ia tidak ingin kesibukan pekerjaan membuatnya kehilangan kesempatan untuk melihat ketiga anaknya tumbuh dewasa.</p>
+  <p>Sementara itu, Zu Xi tetap menjadi sosok yang menjaga kehangatan rumah. Masakannya, perhatiannya, serta kebiasaannya memastikan semua anggota keluarga dalam keadaan baik menjadi bagian dari keseharian yang selalu Lime nikmati.</p>
+  <p>Keluarga Shen bukanlah keluarga yang sempurna. Mereka tetap memiliki perbedaan pendapat, sesekali berselisih karena hal-hal kecil, atau mengalami kesibukan masing-masing. Namun, mereka terbiasa menyelesaikan permasalahan melalui komunikasi tanpa menggunakan kekerasan.</p>
+  <p>Bagi Lime, kebahagiaan keluarga tidak selalu harus diwujudkan melalui sesuatu yang besar. Terkadang, bermain game bersama Renji, menemani Yao Ming bermain, menyantap masakan ibunya, atau sekadar berbincang dengan ayahnya sudah cukup membuat hari terasa menyenangkan.</p>
+  <div class="photo-strip">
+   <img src="https://images.openai.com/static-rsc-4/4HiphovvmYjx_ygKiv_2uU78D50bwK_baFUot7KiOxZ6-VGlXIsASFp7_VhacvFpFOG-0P8rP8qWjpZkNSNxAxd9Ovzm2CEx-l30hmK5RRvuSytZRjpr5f1NDPXlowLjZ9_y86oXsHewHQPUxMiWk2ZTo4GQGZdRuRT7lmKTo1jvzYuijXj2hNJwDM0fcQxr?purpose=fullsize" alt="Meja makan bernuansa hangat">
+   <img src="https://images.openai.com/static-rsc-4/knAZuzsc1PtrrkIXG_8LPsfguo1cxc9VkuIqLoqfqtu3DjtotkiBGtnhV04tTjOmlrDiafmexzyi6Mg-VCHSULf23AuRbeNxvSLP-HI3Q8qGXKwcSYRLeXFFzcnxE0iWNJvUp3ZPzErRS6-z9ve8VKrVGXQshXZx9JzyN1_NgtpKn9b7fLUy-BKR5Ajz1kO2?purpose=fullsize" alt="Hidangan rumahan">
+  </div>
+ </section>
+
+ <section class="section">
+  <div class="section-heading"><span class="section-number">VII.</span><h2>Kehidupan Lime Sekarang</h2></div>
+  <p>Kini, Shen Lime Auren telah berusia 18 tahun. Ia menjalani kehidupannya di Jakarta bersama keluarga yang selalu mendukungnya.</p>
+  <p>Meskipun berasal dari keluarga pebisnis yang berkecukupan, Lime tidak selalu tertarik untuk menunjukkan latar belakang keluarganya kepada orang lain. Ia lebih suka menjalani kehidupan secara sederhana dan menikmati hal-hal yang disukainya.</p>
+  <p>Ia masih menjadi sosok yang terkadang gugup ketika bertemu orang baru, tetapi perlahan mulai memahami bahwa kehidupan akan selalu mempertemukannya dengan berbagai macam orang dan pengalaman.</p>
+  <p>Lime tidak merasa harus berubah menjadi seseorang yang berbeda hanya untuk diterima oleh lingkungan sekitarnya. Ia lebih memilih berkembang dengan caranya sendiri, menikmati setiap proses, dan menjalani kehidupan tanpa terburu-buru.</p>
+ </section>
+
+ <section class="closing">
+  <div class="eyebrow">VIII. Penutup</div>
+  <h2>A Life Called Lime</h2>
+  <p>Tidak semua cerita kehidupan harus dimulai dengan kesedihan, kehilangan, ataupun keluarga yang berantakan. Terkadang, seseorang tumbuh dari kehidupan yang penuh kehangatan, kasih sayang, dan kebahagiaan sederhana.</p>
+  <p>Begitu pula dengan Shen Lime Auren.</p>
+  <p>Ia bukan seseorang yang memiliki masa lalu kelam untuk disembunyikan. Ia hanyalah seorang pemuda yang tumbuh di tengah keluarga yang menyayanginya, melewati perpindahan negara, beradaptasi dengan lingkungan baru, dan perlahan mengenal dirinya sendiri.</p>
+  <p>Di usianya yang ke-18, masih banyak hal yang belum ia ketahui tentang kehidupan. Akan ada banyak orang baru, pengalaman baru, dan situasi yang mengharuskannya keluar dari zona nyaman.</p>
+  <p>Sebab, kisah Lime bukan tentang bagaimana ia bertahan dari masa lalu, melainkan tentang bagaimana ia akan menjalani masa depannya.</p>
+  <div class="signature">— The story continues.</div>
+ </section>
+</main>
+<footer>Shen Lime Auren · A personal character biography</footer>
+</body>
+</html>
